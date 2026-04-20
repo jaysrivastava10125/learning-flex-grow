@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 20px;
+}
+main section {
+  height: 100%;
+  background-color: crimson;
+  flex-grow: 1;
+  transition: all 0.3s linear;
+}
+main section:nth-child(1) {
+  background-image: url(https://i.pinimg.com/736x/e4/02/27/e402275ce3876b99128a1d7ebee72f46.jpg);
+  background-size: cover;
+  background-position: center;
+}
+main section:nth-child(2) {
+  background-image: url(https://i.pinimg.com/736x/10/23/bd/1023bdd47e40cfd171cfb1f850b8e6c7.jpg);
+  background-size: cover;
+  background-position: center;
+}
+main section:nth-child(3) {
+  background-image: url(https://i.pinimg.com/originals/90/85/c4/9085c42bd6449293ad70ca86847587aa.jpg);
+  background-size: cover;
+  background-position: center;
+}
+main section:nth-child(4) {
+  background-image: url(https://i.pinimg.com/736x/33/81/a0/3381a0ecbb89918c2a289184ede75bd3.jpg);
+  background-size: cover;
+  background-position: center;
+}
+main section:nth-child(5) {
+  background-image: url(https://i.pinimg.com/736x/1e/af/92/1eaf92fa924f740f2b2678a1bf4fe749.jpg);
+  background-size: cover;
+  background-position: center;
+}
+main section:hover {
+  flex-grow: 3;
+}/*# sourceMappingURL=style.css.map */
